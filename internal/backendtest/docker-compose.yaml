@@ -105,12 +105,12 @@ services:
 
   rust:
     <<: *common
-    image: rust:1.100
+    image: rust:1.101
     command: ["rust"]
 
   javascript:
     <<: *common
-    image: node:26.13
+    image: node:26.15
     command: ["javascript"]
 
   typescript:
